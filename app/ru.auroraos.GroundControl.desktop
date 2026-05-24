@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.auroraos.GroundControl
+Exec=/usr/bin/ru.auroraos.GroundControl
+Name=GroundControl
+Name[ru]=GroundControl
+
+[X-Application]
+Permissions=DeviceInfo;Documents;Downloads;Internet;Location;MediaIndexing;Pictures;PublicDir;RemovableMedia
+OrganizationName=ru.auroraos
+ApplicationName=GroundControl
+ExecDBus=/usr/bin/ru.auroraos.GroundControl

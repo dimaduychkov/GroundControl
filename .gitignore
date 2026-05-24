@@ -1,0 +1,4 @@
+*.pro.user
+/.git
+app/data
+*.zip
